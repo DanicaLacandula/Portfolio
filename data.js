@@ -1,7 +1,7 @@
 // EDIT THIS FILE ONLY. Anything in [square brackets] is a placeholder.
 // Keep the quotes and commas. Leave a value as "" to hide it.
 const SITE = {
-  name: "[Danica B. Lacandula]",
+  name: "Danica B. Lacandula",
   headline: "Bachelor of Science in Computer Science, New Era University",
   photo: "photo.png",   // e.g. "photo.png" (upload it beside index.html)
   resume: "",  // e.g. "resume.pdf"
